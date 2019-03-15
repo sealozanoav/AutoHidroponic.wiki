@@ -4,7 +4,7 @@
 
 El pH es una medida de acidez o alcalinidad de una disolución, la escala de pH varía entre 0 y 14. El pH indica la concentración de iones hidrógeno [H]+ presentes en determinadas disoluciones. Se puede cuantificar de forma precisa mediante un sensor que mide la diferencia de potencial entre dos electrodos: un electrodo de referencia (de plata/cloruro de plata) y un electrodo de vidrio que es sensible al ion de hidrógeno. Esto es lo que formará la sonda. Además hay que utilizar un circuito electrónico para acondicionar la señal adecuadamente y que podamos usar este sensor con un microcontrolador.
 
-## Sonda:
+## Sonda con conector BNC:
 
 ![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2002.36.16.jpeg)
 
