@@ -6,7 +6,10 @@ El pH es una medida de acidez o alcalinidad de una disolución, la escala de pH 
 
 ## Sonda:
 
+![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2002.36.16.jpeg)
+
 ## Circuito
+
 ![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2001.19.58.jpeg)
 
 A continuación se muestran las especificaciones del circuito del sensor.
