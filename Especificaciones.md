@@ -58,7 +58,7 @@ Obteniendo así la ecuación _**Y = -5.55555*X + 20.9267**_
 
 ![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2002.41.22.jpeg)
 
-##Conexión
+## Conexión
 
 A continuación, conectamos el sensor por medio de una entrada ADC, una alimentación de 5 V, y dos Gnd que están separadas en el circuito del sensor, pero que en realidad son la misma tierra.
 
