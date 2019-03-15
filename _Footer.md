@@ -19,6 +19,8 @@ Además, tenemos que calcular la conversión de tensión que nos brindará el se
 
 Al sensar, fueron obtenidos valores de tensión de 3.054 V y 2,532 V para las soluciones de pH 4.01 y pH 6.86 respectivamente.
 
+![]( https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-14%20at%2018.20.56.jpeg)
+
 A partir de estos datos y teniendo en cuenta que el sensor es lineal, tomamos el valor de pH como la variable dependiente, y el valor de tensión como la variable independiente, y formulamos la ecuación de una recta de la siguiente manera:
 
 * Yo=6.86 pH
