@@ -6,7 +6,7 @@ _AutoHIdroponic_ es un proyecto desarrollado para la asignatura de Sistemas Embe
 * Anderson Danilo Guerrero
 * Germán Felipe Hernández
 * Sergio Andrés Lozano
-* Jorge Jefferson Pinzón
-* Jhonathan Quintero
-* Juan Pablo Rvadeneira
+* Jorge Jéfersson Pinzón
+* Jhonatan Quintero
+* Juan Pablo Rivadeneira
 * Juan Manuel Serrato
