@@ -1,7 +1,7 @@
 # Sensor de PH-4502C
 
 ## Circuito:
-
+![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2001.19.58.jpeg)
 
 ## Funcionamiento:
 
