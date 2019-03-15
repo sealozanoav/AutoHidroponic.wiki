@@ -58,13 +58,7 @@ Obteniendo así la ecuación _**Y = -5.55555*X + 20.9267**_
 
 ![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2002.41.22.jpeg)
 
-A continuación, procedemos a conectar el sensor por medio de una entrada ADC, una alimentación de 5 V, y dos Gnd que están separadas en el circuito del sensor, pero que en realidad son la misma tierra.
+##Conexión
 
-## Código:
-
-Consiste en tomar 10 muestras por medio de la entrada analógica, ordenarlas, y descartar los datos atípicos (la muestra más baja y la más alta en este caso). A continuación se calcula el valor medio con las muestras restantes convirtiendo el valor de tensión medido en una variable llamada PhVol.
-
-Después, haciendo uso de la ecuación característica de nuestro sensor, obtenemos el pHValue (variable dependiente) a partir del pHVol (variable independiente), y por último imprimimos el valor obtenido.
-
-
+A continuación, conectamos el sensor por medio de una entrada ADC, una alimentación de 5 V, y dos Gnd que están separadas en el circuito del sensor, pero que en realidad son la misma tierra.
 
