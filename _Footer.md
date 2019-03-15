@@ -30,7 +30,7 @@ El potenciómetro más cercano al conector BNC de la sonda se encarga de regular
       
 Además, tenemos que calcular la conversión de tensión que nos brindará el sensor de pH, para lo cual necesitaremos dos valores de referencia en pH, midiendo la tensión que devuelve el sensor en el pin Po. Para estos valores de referencia, fueron utilizadas dos soluciones de calibración en sobre, cuyos valores fueron de pH 4.01 y pH 6.86.
 
-Al sensar, fueron obtenidos valores de tensión de 3.045 V y 2,532 V para las soluciones de pH 4.01 y pH 6.86 respectivamente.
+Al sensar y medir los valores de tensión con un multímetro, fueron obtenidos valores de tensión de 3.045 V y 2,532 V para las soluciones de pH 4.01 y pH 6.86 respectivamente.
 
 ![]( https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-14%20at%2018.20.56.jpeg)
 
