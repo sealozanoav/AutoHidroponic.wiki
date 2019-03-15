@@ -41,11 +41,11 @@ A partir de estos datos y teniendo en cuenta que el sensor es lineal, tomamos el
 * Xo=2.532 V
 * X1=3.045 V
 
-* m=(Y1-Yo)/(X1-Xo)= (4.01-6.86)/(3.045-2.532)= **-5.55555**
+* m=(Y1-Yo)/(X1-Xo)= (4.01-6.86)/(3.045-2.532)= **-5.5555**
 
-* b=Yo-mX1=6.86-(-5.55555)*2.532= **20.92667**
+* b=Yo-mX1=6.86-(-5.5555)*2.532= **20.9267**
 
-Obteniendo así la ecuación _**Y = -5.55555*X + 20.02667**_
+Obteniendo así la ecuación _**Y = -5.55555*X + 20.9267**_
 
 A continuación, procedemos a conectar el sensor por medio de una entrada ADC, una alimentación de 5 V, y dos Gnd que están separadas en el circuito del sensor, pero que en realidad son la misma tierra.
 
