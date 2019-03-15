@@ -4,7 +4,7 @@
 
 El pH es una medida de acidez o alcalinidad de una disolución, la escala de pH varía entre 0 y 14. El pH indica la concentración de iones hidrógeno [H]+ presentes en determinadas disoluciones. Se puede cuantificar de forma precisa mediante un sensor que mide la diferencia de potencial entre dos electrodos: un electrodo de referencia (de plata/cloruro de plata) y un electrodo de vidrio que es sensible al ion de hidrógeno. Esto es lo que formará la sonda. Además hay que utilizar un circuito electrónico para acondicionar la señal adecuadamente y que podamos usar este sensor con un microcontrolador.
 
-### Sonda:
+## Sonda:
 
 ## Circuito
 ![](https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-15%20at%2001.19.58.jpeg)
@@ -30,7 +30,7 @@ El potenciómetro más cercano al conector BNC de la sonda se encarga de regular
       
 Además, tenemos que calcular la conversión de tensión que nos brindará el sensor de pH, para lo cual necesitaremos dos valores de referencia en pH, midiendo la tensión que devuelve el sensor en el pin Po. Para estos valores de referencia, fueron utilizadas dos soluciones de calibración en sobre, cuyos valores fueron de pH 4.01 y pH 6.86.
 
-Al sensar, fueron obtenidos valores de tensión de 3.054 V y 2,532 V para las soluciones de pH 4.01 y pH 6.86 respectivamente.
+Al sensar, fueron obtenidos valores de tensión de 3.045 V y 2,532 V para las soluciones de pH 4.01 y pH 6.86 respectivamente.
 
 ![]( https://github.com/sealozanoav/AutoHidroponic/blob/master/WhatsApp%20Image%202019-03-14%20at%2018.20.56.jpeg)
 
