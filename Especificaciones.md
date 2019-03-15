@@ -1,5 +1,7 @@
 # Especificaciones 
 
+A continuación se presentan las especificaciones de los sensores utizados en el proyecto, así como su respectivo funcionamiento.
+
 # Sensor de PH-4502C
 
 ## Funcionamiento:
